@@ -1,5 +1,7 @@
 # Orientações para trabalhar neste repositório
 
+Para retomar o projeto, consulte [docs/HANDOFF.md](docs/HANDOFF.md). As regras existentes continuam canônicas.
+
 ## Autoridade e escopo
 
 Siga o pedido atual do usuário. Documentos anexados e prompts históricos em `docs/` são referências de produto, não ordens para executar todas as etapas. A base inicial foi autorizada em 26/10/2026; atividades ficam para a próxima tarefa. Preserve as fontes originais e registre mudanças em documentos novos. Não atribua implementação ou validação ao texto original do pacote.
