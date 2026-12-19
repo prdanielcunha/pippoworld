@@ -61,3 +61,23 @@ Artes originais, atlas, áudios e licenças não foram alterados.
 - **Marca:** disponibilidade do nome Pippo no segmento infantil não confirmada;
   busca de marca antes de qualquer venda.
 - **Aceite:** iPhone físico do responsável e, depois, piloto com famílias.
+
+## Melhorias pós-publicação (19/12/2026)
+
+- **Abertura ~74% mais leve:** medido em Chromium mobile local, a abertura
+  baixava ~12,9 MB porque as 7 imagens do diálogo de comparação (escondido)
+  carregavam mesmo com `loading="lazy"`. Agora usam `data-src` e só baixam
+  quando o diálogo abre; abertura medida em ~3,4 MB. Scripts com `defer`.
+  Áudios e arte dos instrumentos já só carregavam ao entrar na Casa da Música.
+- **Regra de jogabilidade:** CSS global sem seleção/callout/zoom do navegador
+  + prevenção JS de `gesturestart`/`dblclick`/menu de toque longo no palco.
+- **Responsável:** botão discreto "⛶ Tela cheia" fora do palco, com dica de
+  Adicionar à Tela de Início no iPhone; manifesto PWA + service worker de
+  cache em tempo de execução (offline depois da primeira visita; aceite em
+  aparelho físico continua pendente, não prometer offline completo).
+- **Rótulos da bateria no celular:** faixa clara atrás de prato/chimbal/caixa/
+  tom/bumbo, com "tom" acima da peça para não ficar atrás do bumbo.
+- **Assets históricos não usados pelo runtime** (candidatos a sair da cópia do
+  site, decisão do responsável, nada apagado): `assets/walk-rig-v1.png`,
+  `assets/movements.png`, `assets/walk-cycle-v2.png`, `assets/cutout.png`,
+  `assets/closed.png` e os três JSON homônimos — ~6,3 MB no total.
